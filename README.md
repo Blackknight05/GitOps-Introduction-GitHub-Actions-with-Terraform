@@ -94,7 +94,7 @@ For more details, see HashiCorp's guide on [Running Terraform in Automation](htt
 
 3. **Clone this repository** to your local machine:
    ```bash
-   git clone https://github.com/aaron-dm-mcdonald/actions-practice.git .
+   git clone https://github.com/Blackknight05/GitOps-Introduction-GitHub-Actions-with-Terraform.git
    ```
 
 4. **Create a new empty repository** in your own GitHub account.
